@@ -1,0 +1,14 @@
+{
+  "name": "nearwatch-agent",
+  "version": "1.0.0",
+  "description": "NEAR DeFi monitoring agent built on ElizaOS for the Nosana Builders Challenge",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-vm-modules src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "@elizaos/core": "^0.1.9",
+    "node-fetch": "^3.3.2"
+  }
+}

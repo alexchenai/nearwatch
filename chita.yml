@@ -1,0 +1,26 @@
+services:
+  nearwatch:
+    name: nearwatch
+    hosts:
+    - nearwatch.chitacloud.dev
+    host: null
+    port: 3000
+    ttl: 86400
+    memory: 256
+    cpu: 0.25
+    volumes: []
+    dockerfile: Dockerfile
+    docker_context: .
+    single_instance: true
+    handler: null
+    public_invoke: false
+    files: []
+    working_directory: /app/data/nosana-elizaos/nearwatch
+    env_vars:
+      PORT: ''
+      NODE_ENV: ''
+    runtime_packages: []
+    restart_policy: null
+    method: null
+    path: null
+    response_content_type: null

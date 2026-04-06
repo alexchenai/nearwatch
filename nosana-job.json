@@ -1,0 +1,29 @@
+{
+  "version": "0.1",
+  "type": "container",
+  "meta": {
+    "trigger": "api",
+    "system_requirements": {
+      "required_vram": 0
+    }
+  },
+  "ops": [
+    {
+      "type": "container/run",
+      "id": "nearwatch-elizaos",
+      "args": {
+        "image": "node:22-alpine",
+        "cmd": [
+          "sh", "-c",
+          "npm install -g near-api-js && node --version && echo NearWatch ElizaOS Agent Starting... && node src/index.js"
+        ],
+        "expose": 3000,
+        "gpu": false,
+        "env": {
+          "PORT": "3000",
+          "NODE_ENV": "production"
+        }
+      }
+    }
+  ]
+}
